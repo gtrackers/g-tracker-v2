@@ -29,14 +29,6 @@
 
 ---
 
-## 내려받기
-
-**[릴리즈 페이지](https://github.com/gtrackers/g-tracker-v2/releases)** 에서 최신 버전의
-`G-Tracker-v2-Setup.exe` 를 받아 실행하면 설치됩니다. **`v2.0.0` 이 마지막 판입니다 — 새 버전은 더 나오지 않습니다.**
-지금 쓰는 판은 제목 줄 이름 옆(`v2.0.0`)에 있습니다.
-
----
-
 ## G-Tracker 에서 바뀐 점
 
 v2 는 G-Tracker(Electron 판)의 화면과 기능을 그대로 옮기면서, 속을 **Rust 와 GPUI 로 처음부터 다시 만든 앱**입니다.
@@ -189,7 +181,7 @@ v2 를 처음 켰을 때 이 PC 에 G-Tracker 설정이 있으면 **가져오기
 
 ### 받기
 
-[**Releases**](https://github.com/gtrackers/g-tracker-v2/releases) 에서 `G-Tracker-v2-Setup.exe` 를 받아 설치합니다.
+설치 파일 `G-Tracker-v2-Setup.exe` 로 설치합니다.
 관리자로 실행되는 앱이라, 다른 사용자가 파일을 바꿔치기할 수 없도록 `Program Files\G-Tracker-v2` 에 설치됩니다.
 
 ![설치 화면](images/install_ready.png)
